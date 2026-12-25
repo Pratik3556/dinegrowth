@@ -1,0 +1,39 @@
+# DineGrowth
+
+> DineGrowth helps restaurants attract more guests, increase direct bookings, and build lasting customer relationships through websites, marketing, and automation.
+
+## Pages
+- [Home](https://dinegrowth.com/): Overview of DineGrowth, core channels, services summary, 3-step process, and key FAQs.
+- [About](https://dinegrowth.com/about): Who DineGrowth serves (independent restaurants, cafes & bakeries, cloud kitchens, hospitality brands) and our restaurant-first principles.
+- [Services](https://dinegrowth.com/services): Restaurant websites, performance marketing, WhatsApp & automation, local search & reviews, and guest retention.
+- [Process](https://dinegrowth.com/process): Our 3-step process - Understand, Build, Improve.
+- [Plans](https://dinegrowth.com/plans): Engagement options (Digital setup, Growth partnership, Automation setup) and full FAQ.
+- [Contact](https://dinegrowth.com/contact): Request a tailored growth plan or quote.
+- [Privacy](https://dinegrowth.com/privacy): How DineGrowth handles enquiry details.
+
+## Who DineGrowth Is For
+Independent restaurants, cafes, cloud kitchens, and growing hospitality brands looking to improve their digital presence and customer journeys.
+
+## Core Services
+- **Restaurant websites**: Mobile-friendly websites with menus, clear calls to action, reservations, and direct ordering integrations.
+- **Performance marketing**: Local Meta and Google campaigns designed around real restaurant goals, from awareness to reservations.
+- **WhatsApp & automation**: Automate enquiry replies, booking reminders, guest follow-ups, and relevant promotions.
+- **Local search & reviews**: Improve visibility in local searches and build a consistent process for collecting genuine guest feedback.
+- **Guest retention**: Build permission-based guest lists, loyalty campaigns, and thoughtful offers that encourage return visits.
+
+## How DineGrowth Works
+1. **Understand**: Review your restaurant, audience, current online presence, and growth priorities.
+2. **Build**: Agree on a focused strategy and implement the websites, campaigns, and systems you need.
+3. **Improve**: Track relevant metrics, identify what works, and refine your approach over time.
+
+## Engagement Plans
+- **Digital setup** (Foundation): For restaurants that need a stronger online presence. Includes restaurant website, menu and enquiry experience, and local visibility review.
+- **Growth partnership** (Ongoing growth): For restaurants ready to invest in consistent customer acquisition. Includes campaign strategy, performance tracking, and guest retention campaigns.
+- **Automation setup** (Smarter operations): For teams that want less manual follow-up. Includes CRM and guest journeys, booking reminders, and WhatsApp integrations.
+
+## Frequently Asked Questions
+- **Who is DineGrowth for?** Independent restaurants, cafes, cloud kitchens, and growing hospitality brands looking to improve their digital presence and customer journeys.
+- **Can you work with our existing website?** Yes, subject to the platform and access available. We can assess whether improving your current website or rebuilding it makes more sense.
+- **Do you manage paid advertising?** Paid campaign management can be included in an agreed growth plan. Advertising spend is separate from service fees.
+- **How much does it cost?** Pricing depends on your requirements, integrations, and ongoing support. We prepare a tailored quote after understanding your needs.
+- **How do you measure growth?** We agree on relevant goals such as enquiries, reservations, direct orders, campaign costs, and repeat visits, based on the data available.

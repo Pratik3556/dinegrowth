@@ -1,0 +1,21 @@
+{
+  "name": "DineGrowth - Restaurant growth, simplified.",
+  "short_name": "DineGrowth",
+  "description": "DineGrowth helps restaurants attract more guests, increase direct bookings and build lasting customer relationships through websites, marketing and automation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#880e16",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/logo.webp",
+      "sizes": "160x160",
+      "type": "image/webp"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://dinegrowth.com/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/hero-service.jpg</image:loc>
+      <image:title>DineGrowth - Restaurant growth, simplified.</image:title>
+      <image:caption>Waitress serving a guest in a welcoming restaurant</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/hero-dining.jpg</image:loc>
+      <image:title>Fine dining atmosphere</image:title>
+      <image:caption>Candlelit restaurant table with plated dinner dish and wine glass</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dinegrowth.com/about</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/about-dining-room.jpg</image:loc>
+      <image:title>About DineGrowth</image:title>
+      <image:caption>Warm restaurant dining room with wooden tables and inviting seating</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/about-cafe-counter.jpg</image:loc>
+      <image:title>Cafes and bakeries</image:title>
+      <image:caption>Inviting cafe counter with espresso machine and pastry display</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dinegrowth.com/services</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/services-chef-prep.jpg</image:loc>
+      <image:title>DineGrowth Restaurant Services</image:title>
+      <image:caption>Chef preparing food in a professional restaurant kitchen</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/services-plating.jpg</image:loc>
+      <image:title>Restaurant websites and bookings</image:title>
+      <image:caption>Chef carefully plating a gourmet dish in a restaurant</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dinegrowth.com/process</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/process-finishing.jpg</image:loc>
+      <image:title>How DineGrowth Works</image:title>
+      <image:caption>Chef adding finishing touches to a plated restaurant dish</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dinegrowth.com/plans</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/plans-cafe-table.jpg</image:loc>
+      <image:title>DineGrowth Plans</image:title>
+      <image:caption>Freshly prepared sandwiches and coffee latte at a cafe table</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dinegrowth.com/contact</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dinegrowth.com/images/contact-team.jpg</image:loc>
+      <image:title>Contact DineGrowth</image:title>
+      <image:caption>Two restaurant workers reviewing a laptop at a cafe counter</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dinegrowth.com/privacy</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
