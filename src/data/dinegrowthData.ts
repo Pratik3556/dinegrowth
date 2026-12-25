@@ -100,7 +100,7 @@ export interface DiningMomentItem {
 }
 
 export const BRAND_LOGO_SRC = '/logo.webp';
-export const OS_APP_URL = 'https://dinegrowth-os.prasun-sharm.workers.dev';
+export const OS_APP_URL = 'https://app.dinegrowth.in';
 
 export const OS_HIGHLIGHTS: DiningMomentItem[] = [
   {
