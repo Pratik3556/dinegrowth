@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BRAND_LOGO_SRC, NAV_LINKS } from '../data/dinegrowthData';
+import { BRAND_LOGO_SRC, NAV_LINKS, OS_APP_URL } from '../data/dinegrowthData';
 import { useRouter } from '../router/RouterContext';
 import { Link } from './Link';
 
@@ -53,6 +53,14 @@ export function Header() {
                 </Link>
               );
             })}
+            <a
+              href={OS_APP_URL}
+              rel="noopener noreferrer"
+              target="_blank"
+              onClick={() => setMenuOpen(false)}
+            >
+              OS <span aria-hidden="true">↗</span>
+            </a>
             <Link
               className="btn primary nav-mobile-cta"
               to="/contact"

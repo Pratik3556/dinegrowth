@@ -100,6 +100,34 @@ export interface DiningMomentItem {
 }
 
 export const BRAND_LOGO_SRC = '/logo.webp';
+export const OS_APP_URL = 'https://dinegrowth-os.prasun-sharm.workers.dev';
+
+export const OS_HIGHLIGHTS: DiningMomentItem[] = [
+  {
+    title: 'Digital menu & QR Studio',
+    description:
+      'Live mobile menus with Veg, Non-Veg, Egg and Jain tags plus print-ready table tents, flyers and review stand QRs.',
+    icon: 'website',
+  },
+  {
+    title: 'Host stand & direct bookings',
+    description:
+      'Manage lunch and dinner slots, cover limits, walk-ins and private dining enquiries from one tablet-friendly desk.',
+    icon: 'reservations',
+  },
+  {
+    title: 'WhatsApp & review routing',
+    description:
+      'Automated FAQ replies, booking reminders and post-visit check-ins that send 4–5★ ratings to Google and lower ratings privately to your manager.',
+    icon: 'whatsapp',
+  },
+  {
+    title: '+91 Guest CRM & vouchers',
+    description:
+      'Phone-first guest profiles with visit history, birthdays, opt-in tags, CSV export and single-use door-redeemable vouchers.',
+    icon: 'retention',
+  },
+];
 
 export const PHOTOS = {
   // Home page (unique)

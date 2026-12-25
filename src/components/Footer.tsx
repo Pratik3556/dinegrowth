@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import { BRAND_LOGO_SRC, FOOTER_LINKS } from '../data/dinegrowthData';
+import { BRAND_LOGO_SRC, FOOTER_LINKS, OS_APP_URL } from '../data/dinegrowthData';
 import { useRouter } from '../router/RouterContext';
 import { Link } from './Link';
 
@@ -30,6 +30,9 @@ export function Footer() {
               </Link>
             );
           })}
+          <a href={OS_APP_URL} rel="noopener noreferrer" target="_blank">
+            DineGrowth OS
+          </a>
         </nav>
       </div>
 

@@ -3,7 +3,7 @@ import { CtaBand } from '../components/CtaBand';
 import { Icon } from '../components/Icons';
 import { ResilientFigure } from '../components/ResilientImage';
 import { ServicesSection } from '../components/ServicesSection';
-import { CHANNELS, PHOTOS, SERVICE_SPOTLIGHTS } from '../data/dinegrowthData';
+import { CHANNELS, OS_APP_URL, PHOTOS, SERVICE_SPOTLIGHTS } from '../data/dinegrowthData';
 
 export function ServicesPage() {
   return (
@@ -74,6 +74,22 @@ export function ServicesPage() {
               {channel.label}
             </span>
           ))}
+        </div>
+        <div className="expect-box alt" style={{ marginTop: 28 }}>
+          <span className="eyebrow">Powered by DineGrowth OS</span>
+          <p style={{ margin: '10px 0 14px', color: 'var(--muted)' }}>
+            Manage your live menu, print-ready QR studio, direct table bookings,
+            single-use vouchers, WhatsApp rules and guest CRM from one desk — with
+            zero commission on direct bookings.
+          </p>
+          <a
+            className="btn outline"
+            href={OS_APP_URL}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Explore DineGrowth OS <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
 

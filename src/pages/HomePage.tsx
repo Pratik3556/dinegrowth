@@ -9,6 +9,8 @@ import {
   HOME_FOCUS_AREAS,
   HOME_NICHE_FORMATS,
   HOME_NICHE_GAPS,
+  OS_APP_URL,
+  OS_HIGHLIGHTS,
   PHOTOS,
 } from '../data/dinegrowthData';
 
@@ -163,6 +165,52 @@ export function HomePage() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="os-title" className="section">
+        <div className="sectionhead-split">
+          <div className="sectionhead">
+            <span className="eyebrow">
+              <span className="dot" /> Included platform
+            </span>
+            <h2 id="os-title">Meet DineGrowth OS.</h2>
+            <p className="lead">
+              Every growth engagement runs on our lightweight restaurant desk —
+              uniting your digital menu, direct table bookings, QR studio,
+              WhatsApp automations, reviews and +91 guest book in one calm workspace.
+            </p>
+            <div className="pillrow">
+              <span className="pill">Zero commission</span>
+              <span className="pill">No POS required</span>
+              <span className="pill">Multi-outlet ready</span>
+            </div>
+          </div>
+          <div className="actions">
+            <a
+              className="btn primary"
+              href={OS_APP_URL}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              Open DineGrowth OS <span aria-hidden="true">↗</span>
+            </a>
+            <Link className="btn outline" to="/plans">
+              Compare plans
+            </Link>
+          </div>
+        </div>
+
+        <div className="gap-grid" style={{ marginTop: 32 }}>
+          {OS_HIGHLIGHTS.map((item) => (
+            <article key={item.title} className="service moment-card">
+              <div className="symbol">
+                <Icon name={item.icon} />
+              </div>
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+            </article>
+          ))}
         </div>
       </section>
 
