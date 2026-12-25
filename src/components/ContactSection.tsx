@@ -9,8 +9,11 @@ import { InterestSelect } from './InterestSelect';
 import { Link } from './Link';
 import { ResilientFigure } from './ResilientImage';
 
-// Configure VITE_FORM_ENDPOINT with a real HTTPS form endpoint that accepts JSON before launch.
-const FORM_ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT ?? '';
+// Public Google Apps Script Web App endpoint (override anytime via VITE_FORM_ENDPOINT).
+const DEFAULT_FORM_ENDPOINT =
+  'https://script.google.com/macros/s/AKfycbyDxQIo_H0cfabd5ZPpqi_TTIwqIqnJ2cP4CMMzNWRLGAuwYOuNlTS-4B56I_ZkWdPTaQ/exec';
+const FORM_ENDPOINT =
+  (import.meta.env.VITE_FORM_ENDPOINT ?? '').trim() || DEFAULT_FORM_ENDPOINT;
 
 const VALID_INTERESTS = new Set([
   'Not sure yet',
