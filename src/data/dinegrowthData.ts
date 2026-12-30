@@ -267,6 +267,8 @@ export const NAV_LINKS: NavLinkItem[] = [
 
 export const CHANNELS: ChannelItem[] = [
   { label: 'Websites', icon: 'website' },
+  { label: 'Social media', icon: 'marketing' },
+  { label: 'Video editing', icon: 'website' },
   { label: 'Google visibility', icon: 'location' },
   { label: 'WhatsApp', icon: 'whatsapp' },
   { label: 'Reservations', icon: 'reservations' },
@@ -487,6 +489,28 @@ export const SERVICES: ServiceItem[] = [
       'Repeat-visit campaigns that turn first-time diners into regulars',
     ],
     icon: 'retention',
+  },
+  {
+    title: 'Social media management',
+    description:
+      'Consistent Instagram & Facebook presence that showcases your dishes, ambience, offers and dining story.',
+    details: [
+      'Content calendars, captions, posting schedules and highlight structure',
+      'Menu launches, festival specials and weekend dining promotions',
+      'Profile optimization connecting views directly to bookings and DMs',
+    ],
+    icon: 'marketing',
+  },
+  {
+    title: 'Video editing & Reels',
+    description:
+      'Scroll-stopping short-form Reels, food promos and ad creatives edited from your phone or shoot footage.',
+    details: [
+      'Crisp edits for Instagram Reels, YouTube Shorts and paid ad creatives',
+      'Clean pacing, color grading, beat-synced cuts and branded text overlays',
+      'Turning raw kitchen, plating and ambience clips into guest-driving videos',
+    ],
+    icon: 'website',
   },
 ];
 
